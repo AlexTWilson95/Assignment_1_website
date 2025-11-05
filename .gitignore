@@ -1,0 +1,22 @@
+# Ignore OS system files
+.DS_Store
+Thumbs.db
+
+# Ignore node modules (if you ever use npm in the future)
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore video cache/temp files
+*.mp4~
+*.webm~
+
+# Ignore local environment/IDE files
+*.swp
+.vscode/
+.idea/
+
+#Ignore large video files
+video/*.mp4
+video/*.webm
